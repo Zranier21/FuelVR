@@ -21,18 +21,12 @@ It synchronizes your vehicle's physical dashboard fuel needle, adds 27 working g
 
 ---
 
-## 🛠️ Requirements & Installation
+## 🛠️ Installation (via GTAXVR Suite)
 
-### Requirements
-* **Grand Theft Auto V** (PC)
-* **GTAXVR** (or any VR/flat setup running ScriptHookVDotNet)
-* **ScriptHookV**
-* **ScriptHookVDotNet** (v3)
-
-### Installation
 1. Download the latest `FuelVR_v1.0.0.zip` from the [**Releases**](../../releases) page.
-2. Extract `FuelVR.dll` and `FuelVR.ini` into your `Grand Theft Auto V/scripts/` folder.
-3. *(Optional)* Open `FuelVR.ini` to customize fuel consumption, prices, distances, HUD color thresholds, language (`EN`/`ES`), or button bindings.
+2. Open the **GTAXVR Suite** launcher and go to the **Mods** section.
+3. Import/install the `FuelVR_v1.0.0.zip` package directly through the launcher.
+4. *(Optional)* Customize consumption rates, prices, HUD thresholds, language (`EN`/`ES`), or controls inside `FuelVR.ini` (located in `GTA V/scripts/FuelVR.ini`).
 
 ---
 
@@ -61,7 +55,7 @@ All parameters can be tweaked without recompiling:
 ## 💻 Building from Source
 
 If you want to compile `FuelVR.cs` yourself:
-1. Reference `ScriptHookVDotNet3.dll` (and `System.Windows.Forms.dll` if needed by your compiler setup).
+1. Reference `ScriptHookVDotNet3.dll`.
 2. Compile as a **Class Library (`.dll`)** targeting **.NET Framework 4.8**.
 3. Place the resulting `FuelVR.dll` alongside `FuelVR.ini` in your `GTA V/scripts/` folder.
 
