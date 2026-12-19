@@ -1,6 +1,6 @@
 # ⛽ FuelVR (for GTAXVR)
 
-**FuelVR** is a lightweight, immersive fuel and refueling mod for **Grand Theft Auto V**, built specifically for VR gameplay with **GTAXVR** (R.E.A.L. VR Mod + 6DoF).
+**FuelVR** is a lightweight, immersive fuel and refueling mod for **Grand Theft Auto V**, built specifically for VR gameplay with **GTAXVR**.
 
 It synchronizes your vehicle's physical dashboard fuel needle, adds 27 working gas stations across Los Santos & Blaine County, allows manual refueling with a Jerry Can on foot, and includes an unobtrusive, on-demand VR HUD.
 
