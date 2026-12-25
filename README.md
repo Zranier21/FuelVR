@@ -1,6 +1,6 @@
-# ⛽ FuelVR (for GTAXVR)
+# ⛽ FuelVR (for GTAVXR)
 
-**FuelVR** is a lightweight, immersive fuel and refueling mod for **Grand Theft Auto V**, built specifically for VR gameplay with **GTAXVR**.
+**FuelVR** is a lightweight, immersive fuel and refueling mod for **Grand Theft Auto V**, built specifically for VR gameplay with **GTAVXR**.
 
 It synchronizes your vehicle's physical dashboard fuel needle, adds 27 working gas stations across Los Santos & Blaine County, allows manual refueling with a Jerry Can on foot, and includes an unobtrusive, on-demand VR HUD.
 
@@ -21,10 +21,10 @@ It synchronizes your vehicle's physical dashboard fuel needle, adds 27 working g
 
 ---
 
-## 🛠️ Installation (via GTAXVR Suite)
+## 🛠️ Installation (via GTAVXR Suite)
 
 1. Download the latest `FuelVR_v1.0.0.zip` from the [**Releases**](../../releases) page.
-2. Open the **GTAXVR Suite** launcher and go to the **Mods** section.
+2. Open the **GTAVXR Suite** launcher and go to the **Mods** section.
 3. Import/install the `FuelVR_v1.0.0.zip` package directly through the launcher.
 4. *(Optional)* Customize consumption rates, prices, HUD thresholds, language (`EN`/`ES`), or controls inside `FuelVR.ini` (located in `GTA V/scripts/FuelVR.ini`).
 
@@ -32,7 +32,7 @@ It synchronizes your vehicle's physical dashboard fuel needle, adds 27 working g
 
 ## 🎮 Default Controls (Quest 3 / Xbox / PlayStation)
 
-| Action | Quest 3 (GTAXVR) | Xbox / PlayStation | `.ini` Control ID |
+| Action | Quest 3 (GTAVXR) | Xbox / PlayStation | `.ini` Control ID |
 | :--- | :--- | :--- | :--- |
 | **Refuel at Pump (In Vehicle)** | Hold **L3** | Hold **L3** | `86` (`INPUT_VEH_HORN`) |
 | **Refuel at Pump (On Foot)** | Hold **A** | Hold **A / Cross** | `22` (`INPUT_JUMP`) |
